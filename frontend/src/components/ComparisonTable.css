@@ -1,0 +1,107 @@
+.comparison-table-container {
+  margin: 2rem 0;
+  padding: 2rem 0;
+  border-top: 2px solid #e0e0e0;
+}
+
+.comparison-table-container h3 {
+  color: #333;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  min-width: 600px;
+}
+
+.comparison-table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.comparison-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.comparison-table th:first-child {
+  position: sticky;
+  left: 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  z-index: 10;
+}
+
+.comparison-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.comparison-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.comparison-table tbody tr.even {
+  background-color: #ffffff;
+}
+
+.comparison-table tbody tr.odd {
+  background-color: #f8f9fa;
+}
+
+.feature-label {
+  font-weight: 600;
+  color: #333;
+  background-color: #f0f0f0;
+  position: sticky;
+  left: 0;
+  z-index: 5;
+  border-right: 2px solid #e0e0e0;
+}
+
+.property-col {
+  text-align: center;
+}
+
+.property-col.col-0 {
+  background-color: rgba(102, 126, 234, 0.05);
+}
+
+.property-col.col-1 {
+  background-color: rgba(118, 75, 162, 0.05);
+}
+
+.property-col.col-2 {
+  background-color: rgba(102, 126, 234, 0.1);
+}
+
+.property-col.col-3 {
+  background-color: rgba(118, 75, 162, 0.1);
+}
+
+.property-col.col-4 {
+  background-color: rgba(102, 126, 234, 0.15);
+}
+
+@media (max-width: 768px) {
+  .comparison-table {
+    font-size: 0.85rem;
+  }
+  
+  .comparison-table th,
+  .comparison-table td {
+    padding: 0.6rem;
+  }
+}
+
